@@ -1,20 +1,20 @@
 {
-  "name": "meshcat",
-  "package": "meshcat",
-  "version": "1.0.0",
-  "title": "مكتبة meshcat — مكتبة meshcat للغة APL للغة APL",
-  "description": "مكتبة meshcat للغة APL. كلمات عربية للغة APL تلف حزمة meshcat.",
-  "entry": "meshcat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meshcat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meshcat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meshcat"
+ "name": "meshcat",
+ "package": "meshcat",
+ "version": "1.0.0",
+ "title": "مكتبة meshcat للغة APL",
+ "description": "مكتبة meshcat للغة APL. كلمات عربية للغة APL تلف حزمة meshcat.",
+ "entry": "meshcat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meshcat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meshcat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meshcat"
 }
