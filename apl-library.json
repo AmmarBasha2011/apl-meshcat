@@ -3,7 +3,7 @@
  "package": "meshcat",
  "version": "1.0.0",
  "title": "مكتبة meshcat للغة APL",
- "description": "مكتبة meshcat للغة APL. كلمات عربية للغة APL تلف حزمة meshcat.",
+ "description": "عرض ثلاثي الأبعاد في المتصفح بأسماء عربية: الرسوم المتحركة وخصائصها.",
  "entry": "meshcat_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
